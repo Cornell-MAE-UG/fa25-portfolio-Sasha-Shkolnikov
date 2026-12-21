@@ -39,6 +39,13 @@ image: /assets/images/VDSSV-Cover.jpg
 $$ R_{conv} = \frac{1}{hA} $$
 
 <figure style="text-align:center; margin: 2rem 0;">
+  <img src="{{ '/assets/images/VDSSV-Thermal-Network-Full.png' | relative_url }}"
+       alt="Full thermal resistance circuit with parallel steel wall and extension branches joined by the bolted-joint contact resistance"
+       style="width:100%; height:auto;">
+  <figcaption style="font-size:0.85em; color:#555; margin-top:4px;">Network with an extension: the steel wall and extension branches are in parallel, linked through the bolted joint.</figcaption>
+</figure>
+
+<figure style="text-align:center; margin: 2rem 0;">
   <img src="{{ '/assets/images/VDSSV-Thermal-Network.png' | relative_url }}"
        alt="Thermal resistance circuit for the base case: 2400 W heat source, gas node, fin, steel wall and outer-air resistances to room temperature"
        style="width:100%; height:auto;">
