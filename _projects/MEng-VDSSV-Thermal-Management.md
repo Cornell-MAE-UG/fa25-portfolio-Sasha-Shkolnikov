@@ -165,27 +165,26 @@ $$ R_{conv} = \frac{1}{hA} $$
     <td style="border:1px solid black; padding:6px;">about 40 K</td>
   </tr>
   <tr>
-    <td style="border:1px solid black; padding:6px;">0.9 m aluminum extension*</td>
+    <td style="border:1px solid black; padding:6px;">0.9 m aluminum extension</td>
     <td style="border:1px solid black; padding:6px;">about 321 K</td>
     <td style="border:1px solid black; padding:6px;">about 27 K</td>
   </tr>
   <tr>
-    <td style="border:1px solid black; padding:6px;">0.9 m steel extension*</td>
+    <td style="border:1px solid black; padding:6px;">0.9 m steel extension</td>
     <td style="border:1px solid black; padding:6px;">about 321 K</td>
     <td style="border:1px solid black; padding:6px;">about 27 K</td>
   </tr>
   <tr>
     <td style="border:1px solid black; padding:6px;">External fan (outer h doubled)</td>
     <td style="border:1px solid black; padding:6px;">about 321 K</td>
-    <td style="border:1px solid black; padding:6px;">about 27 K</td>
+    <td style="border:1px solid black; padding:6px;">about 26 K</td>
   </tr>
   <tr>
-    <td style="border:1px solid black; padding:6px;">Heat pump over 0.9 m steel extension*</td>
+    <td style="border:1px solid black; padding:6px;">Heat pump over 0.9 m steel extension</td>
     <td style="border:1px solid black; padding:6px;">about 302 K</td>
     <td style="border:1px solid black; padding:6px;">about 8 K</td>
   </tr>
 </table>
-<p><small>*Extension cases also double the internal fin count.</small></p>
 <figure style="text-align:center; margin: 2rem 0;">
   <img src="{{ '/assets/images/VDSSV-External-Fan.png' | relative_url }}"
        alt="Temperature versus outer convection coefficient"

@@ -20,6 +20,7 @@ permalink: /projects/
   .gallery-item {
     position: relative;
     overflow: hidden;
+    max-height: none; /* let long titles wrap without being clipped */
     border-radius: 12px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
