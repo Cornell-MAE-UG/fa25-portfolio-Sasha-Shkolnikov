@@ -38,6 +38,13 @@ image: /assets/images/VDSSV-Cover.jpg
 <p>Heat has to convect from the gas to the inner wall, conduct through the steel, and convect from the outer surface to the room. I built the base MATLAB model, which treats each step as a thermal resistance:</p>
 $$ R_{conv} = \frac{1}{hA} $$
 
+<figure style="text-align:center; margin: 2rem 0;">
+  <img src="{{ '/assets/images/VDSSV-Thermal-Network.png' | relative_url }}"
+       alt="Thermal resistance circuit for the base case: 2400 W heat source, gas node, fin, steel wall and outer-air resistances to room temperature"
+       style="width:100%; height:auto;">
+  <figcaption style="font-size:0.85em; color:#555; margin-top:4px;">Sample circuit for the base case. Values are from the untuned model at 2400 W, so they differ from the tuned results below.</figcaption>
+</figure>
+
 <p>The network includes the internal fins and bolted-joint contact resistance. Initial inner heat transfer coefficients came from jet impingement and internal duct flow correlations. A lumped-capacitance transient model predicted two very different time scales: seconds for the gas and hours for the steel wall.</p>
 
 </details>
